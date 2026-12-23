@@ -3,7 +3,7 @@
 DEV LOG: Black ops I Version 1.08 Loaded using GoldHEN Plugin loading system.
 
 
----- >Source Still being verified please check back later< ----
+---- >Source is Verified and uploaded< ----
 
 Mod menu: >R3D AC1D
 
